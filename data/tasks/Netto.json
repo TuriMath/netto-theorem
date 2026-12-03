@@ -1,0 +1,14 @@
+{
+  "slug": "Netto",
+  "issue": "TuriMath/netto-theorem#1",
+  "tier": 3,
+  "source": "Sagan, Space-Filling Curves, Thm 1.3; Wikipedia 'Netto's theorem'",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["nonempty_interior_of_iUnion_of_closed", "countable_cover_nhds", "ChartedSpace.locallyCompactSpace", "OpenPartialHomeomorph.isOpen_image_of_subset_source", "continuousOn_iff_isClosed"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "First proof in Lean (no prior Netto file found, see issue). Brouwer on the simplex (via Scarf's lemma) ported from LeanPool Brouwer (Math_XMUM) into Theorems/Netto/Lib; invariance of domain ported from LeanPool ClassificationOfSurfaces (McCorvie, McCarthy; after Kai Lam's mathlib4 PR 36770, Tao). New here: simplex-to-ball Brouwer, no-injection-into-lower-dimension, compact chart cover, Baire argument. Proof needs only charts, T2 and second countability, not smoothness."
+}
