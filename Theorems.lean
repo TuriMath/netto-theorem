@@ -5,3 +5,6 @@ import Theorems.Netto.Equiv
 import Theorems.Netto.Lib.Simplex
 import Theorems.Netto.Lib.Scarf
 import Theorems.Netto.Lib.Brouwer
+import Theorems.Netto.Lib.BrouwerBall
+import Theorems.Netto.Lib.BrouwerBall
+import Theorems.Netto.Lib.InvarianceOfDomain
