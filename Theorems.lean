@@ -8,3 +8,4 @@ import Theorems.Netto.Lib.Brouwer
 import Theorems.Netto.Lib.BrouwerBall
 import Theorems.Netto.Lib.BrouwerBall
 import Theorems.Netto.Lib.InvarianceOfDomain
+import Theorems.Netto.Lib.NoInjection
